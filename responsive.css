@@ -1,0 +1,125 @@
+.nav .ul.active {
+    transform: translateX(0) !important;
+
+}
+
+@media screen and (max-width:1024px) {
+    .nav .ul {
+        position: fixed;
+        left: 0;
+        top: 0;
+        flex-direction: column;
+        background-color: white;
+        padding: 20px;
+        height: 100vh;
+        box-shadow: 2px 4px 20px #dddddd;
+        justify-content: start;
+        width: 300px;
+        transform: translateX(-100%);
+        transition: all .1s linear;
+
+    }
+
+    .nav .ul li {
+        text-align: start;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+
+
+    /* hero section responsive */
+    .section {
+        grid-template-columns: 1fr;
+        margin-top: 100px;
+    }
+
+    .section>div {
+        display: flex;
+        justify-content: center;
+    }
+
+    .section>div .content {
+        text-align: center;
+
+    }
+
+    .macaroons {
+        background-position: center;
+        transform: unset;
+        padding-left: unset;
+
+    }
+
+    .patter-container svg {
+        margin-top: 170px;
+    }
+    .patter-container svg {
+        display: none !important;
+    }
+
+    .policy-section .card {
+    width: fit-content;
+    margin-top: 80px;
+}
+
+    /* svg {
+        display: none;
+    } */
+
+    .image2 {
+        right: 65px;
+    }
+    .policy-section{
+        flex-direction: column;
+        align-items: center;
+}
+.policy-section .card div{
+    justify-content: space-between;
+    position: relative;
+}
+
+.svg-container svg {
+    right: -30px;
+}
+}
+
+
+@media screen and (max-width:575px) {
+    .image2>img {
+        width: 260px;
+    }
+    .image2 {
+        right: 30px;
+    }
+    .image1>img {
+            max-width: 215px;
+
+    }
+    .policy-section .card div h1{
+    font-size: 15px;
+}
+.svg-container svg{
+    width: 90px;
+}
+
+.positive-expression {
+    display: grid;
+    grid-template-columns: none;
+}
+
+.images-container{
+    top: -240px;
+    transform: scale(0.5);
+    padding: 50px 0px 50px 0px;
+}
+
+.images-container::after{
+    display: none;
+}
+
+}
